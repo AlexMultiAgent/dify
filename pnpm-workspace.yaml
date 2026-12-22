@@ -217,7 +217,7 @@ catalog:
   playwright: 1.61.1
   postcss: 8.5.19
   qrcode.react: 4.2.0
-  qs: 6.15.3
+  qs: 6.16.1
   react: 19.2.7
   react-dom: 19.2.7
   react-easy-crop: 6.2.2
